@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Dr. Muhammad Baba Nguru | Official Biography</title>
+<title>Dr.Muhammad Baba Nguru | Official Biography</title>
 
 <style>
 
